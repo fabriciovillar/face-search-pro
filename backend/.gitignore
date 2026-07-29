@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Archivos subidos por usuarios (fotos, firmas)
+uploads/*
+!uploads/.gitkeep
